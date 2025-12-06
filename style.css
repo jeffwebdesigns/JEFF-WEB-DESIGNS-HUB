@@ -1,0 +1,46 @@
+/* GENERAL RESET */
+* {margin:0; padding:0; box-sizing:border-box; font-family: Arial, sans-serif;}
+body {background:#f4f4f4; color:#333;}
+a {text-decoration:none;}
+
+/* NAVIGATION */
+nav {background:#0a0a23; color:white; padding:15px 30px; display:flex; justify-content:space-between; align-items:center;}
+nav h2{font-size:24px;}
+nav ul{list-style:none; display:flex; gap:20px;}
+nav ul li a{color:white; font-size:16px;}
+
+/* HERO */
+.hero{background:linear-gradient(to right, #0a0a23cc,#0a0a23cc), url('images/banner.png'); background-size:cover; background-position:center; color:white; padding:120px 20px; text-align:center;}
+.hero h1{font-size:42px; margin-bottom:10px;}
+.hero p{font-size:20px; margin-bottom:20px;}
+.shop-btn{background:#ffcc00; color:#000; padding:12px 25px; border-radius:5px; font-weight:bold;}
+
+/* PRODUCTS */
+.products{padding:50px 20px; text-align:center;}
+.products h2{font-size:32px; margin-bottom:25px;}
+.product-grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:25px; padding:10px;}
+.product-card{background:white; padding:15px; border-radius:10px; box-shadow:0 0 10px rgba(0,0,0,0.1); text-align:center; transition:transform 0.3s, box-shadow 0.3s;}
+.product-card:hover{transform:translateY(-8px); box-shadow:0 10px 20px rgba(0,0,0,0.2);}
+.product-card img{width:100%; border-radius:10px; margin-bottom:10px;}
+.product-card button{background:#0a0a23; color:white; border:none; padding:10px 15px; border-radius:5px; margin-top:10px; cursor:pointer;}
+.product-card button:hover{background:#ffcc00; color:#000;}
+
+/* CART */
+.cart{padding:50px 20px;}
+.cart-items{background:white; padding:15px; border-radius:10px; margin-bottom:20px;}
+.cart-item{display:flex; justify-content:space-between; padding:10px 0; border-bottom:1px solid #ddd;}
+.cart-item:last-child{border-bottom:none;}
+.cart-total{background:#fff; padding:15px; border-radius:10px; text-align:center;}
+.checkout-btn{background:#ffcc00; border:none; padding:12px 25px; margin-top:10px; font-size:16px; font-weight:bold; cursor:pointer; border-radius:8px;}
+.checkout-btn:hover{background:#e6b800;}
+
+/* PAYMENT & RECEIPT */
+.checkout{padding:50px 20px; text-align:center;}
+.pay-box, .receipt-box{background:#fff; padding:25px; max-width:400px; margin:30px auto; border-radius:15px; box-shadow:0 8px 20px rgba(0,0,0,0.2);}
+.pay-box:hover, .receipt-box:hover{transform:translateY(-5px); box-shadow:0 12px 25px rgba(0,0,0,0.25);}
+.pay-box h1, .receipt-box h3{color:#0a0a23;}
+.pay-box button{cursor:pointer; transition:0.3s;}
+.pay-box button:hover{background:#e6b800; color:#000;}
+
+/* FOOTER */
+footer{background:#0a0a23; color:white; text-align:center; padding:15px 0; margin-top:30px;}

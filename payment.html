@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payment - Jeff Designs Hub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+    <h2>JEFF DESIGNS HUB</h2>
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="cart.html">Cart</a></li>
+    </ul>
+</nav>
+
+<section class="checkout">
+    <h2>Pochi La Biashara Payment</h2>
+
+    <div class="pay-box">
+        <h3>Pochi La Biashara Number:</h3>
+        <h1>0702782850</h1>
+        <p id="amountText">Total Amount: KES 0</p>
+        <button onclick="confirmPay()">I Have Paid</button>
+        <p id="status"></p>
+    </div>
+</section>
+
+<script>
+let cart = JSON.parse(localStorage.getItem("cart")) || [];
+let total = cart.reduce((sum, item) => sum + item.price, 0);
+document.getElementById("amountText").innerText = "Total Amount: KES " + total;
+
+function confirmPay() {
+    document.getElementById("status").innerText = "Thank you! Redirecting to your receipt...";
+    setTimeout(() => {
+        window.location.href = "order-receipt.html";
+    }, 2000);
+}
+</script>
+
+</body>
+</html>
